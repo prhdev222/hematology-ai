@@ -1,0 +1,34 @@
+# Hugging Face Spaces Requirements
+# Optimized for deployment on Hugging Face Spaces
+
+# Streamlit
+streamlit>=1.37.0
+streamlit-plotly>=0.2.0
+
+# Core ML/AI
+torch>=2.0.0
+monai>=1.2.0
+numpy<2.0,>=1.21.0
+
+# Image Processing
+opencv-python-headless>=4.6.0
+Pillow>=9.0.0
+
+# Data Handling
+pandas>=1.5.0
+scipy>=1.9.0
+
+# Visualization
+plotly>=5.0.0
+
+# Supabase Integration
+supabase>=2.0.0
+python-dotenv>=1.0.0
+
+# Cloudinary Integration (optional - for more free storage)
+cloudinary>=1.36.0
+
+# Utilities
+pyyaml>=6.0
+pathlib
+

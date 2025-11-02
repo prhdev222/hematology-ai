@@ -1,0 +1,82 @@
+# MONAI Hematological Cell Classification System - Requirements
+
+# Core framework
+torch>=1.13.0
+torchvision>=0.14.0
+torchaudio>=0.13.0
+
+# MONAI framework
+monai[all]>=1.2.0
+
+# Scientific computing
+numpy>=1.21.0
+pandas>=1.5.0
+scipy>=1.9.0
+
+# Machine learning
+scikit-learn>=1.1.0
+scikit-image>=0.19.0
+
+# Image processing
+opencv-python>=4.6.0
+Pillow>=9.0.0
+imageio>=2.21.0
+
+# Visualization
+matplotlib>=3.5.0
+seaborn>=0.11.0
+plotly>=5.10.0
+
+# Database and data handling
+sqlalchemy>=1.4.0
+psycopg2-binary>=2.9.0  # PostgreSQL adapter
+pymongo>=4.1.0          # MongoDB adapter
+
+# Web framework (for deployment)
+fastapi>=0.85.0
+uvicorn[standard]>=0.18.0
+jinja2>=3.1.0
+
+# API and communication
+requests>=2.28.0
+aiohttp>=3.8.0
+websockets>=10.0
+
+# Configuration and utilities
+pyyaml>=6.0
+configparser>=5.3.0
+python-dotenv>=0.19.0
+
+# Logging and monitoring
+loguru>=0.6.0
+prometheus-client>=0.14.0
+
+# Testing
+pytest>=7.1.0
+pytest-cov>=4.0.0
+pytest-asyncio>=0.21.0
+
+# Development tools
+black>=22.0.0
+flake8>=5.0.0
+mypy>=0.990
+jupyter>=1.0.0
+
+# GPU acceleration (optional but recommended)
+# Uncomment the following if using specific GPU optimizations:
+# cupy-cuda11x>=11.0.0  # For CUDA 11.x
+# cudf-cu11>=22.0.0     # For CUDA 11.x
+
+# Medical imaging specific
+pydicom>=2.3.0           # DICOM file support
+SimpleITK>=2.2.0         # Medical image processing
+nibabel>=4.0.0           # Neuroimaging format support
+
+# Report generation
+reportlab>=3.6.0         # PDF generation
+weasyprint>=57.0         # HTML to PDF conversion
+
+# Development dependencies
+pre-commit>=2.20.0
+sphinx>=5.0.0            # Documentation generation
+sphinx-rtd-theme>=1.0.0  # Documentation theme
